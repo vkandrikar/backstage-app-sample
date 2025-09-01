@@ -22,5 +22,18 @@ yarn start
 # Creating plugin
 
 ```sh
+yarn new
+yarn start
+or
+yarn workspace @backstage/plugin-<plugin-name> start
+```
 
+## AAdding a plugin page to the Sidebar
+
+#### packages/app/src/components/Root/Root.tsx
+
+```sh
+<SidebarGroup label="Plugins" icon={<MenuIcon />}>
+    <SidebarItem icon={ExtensionIcon} to="my-test-plugin" text="My Test Plugin" />
+</SidebarGroup>
 ```

@@ -82,6 +82,10 @@ export const Root = ({ children }: PropsWithChildren<{}>) => (
           {/* Items in this group will be scrollable if they run out of space */}
         </SidebarScrollWrapper>
       </SidebarGroup>
+      <SidebarDivider />
+      <SidebarGroup label="Plugins" icon={<MenuIcon />}>
+        <SidebarItem icon={ExtensionIcon} to="my-test-plugin" text="My Test Plugin" />
+      </SidebarGroup>
       <SidebarSpace />
       <SidebarDivider />
       <NotificationsSidebarItem />
